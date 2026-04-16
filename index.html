@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Language</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 2rem;
+      overflow: hidden;
+    }
+
+    .bg {
+      position: fixed;
+      inset: -20px;
+      background: url('bg.jpg') center center / cover no-repeat;
+      filter: blur(28px) brightness(0.45) saturate(0.8);
+      transform: scale(1.1);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 340px;
+      text-align: center;
+      /* z-index already set above */
+    }
+
+    .title-block {
+      margin-bottom: 2.5rem;
+    }
+
+    .title-block .line {
+      display: block;
+      color: rgba(255,255,255,0.9);
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .title-block .line:nth-child(1) { font-size: 0.75rem; color: rgba(255,255,255,0.5); margin-bottom: 0.4rem; }
+    .title-block .line:nth-child(2) { font-size: 1.3rem; margin-bottom: 0.3rem; }
+    .title-block .line:nth-child(3) { font-size: 1.3rem; margin-bottom: 0.3rem; }
+    .title-block .line:nth-child(4) { font-size: 1.3rem; }
+
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: rgba(255,255,255,0.2);
+      margin: 1.5rem auto 2.5rem;
+      border-radius: 2px;
+    }
+
+    .lang-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .lang-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.1rem 1.4rem;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px;
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      text-decoration: none;
+      color: #fff;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: rgba(255,255,255,0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-btn:active {
+      transform: translateY(0px);
+    }
+
+    .flag {
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .label {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .label .main {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .label .sub {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.45);
+      margin-top: 2px;
+    }
+
+    .arrow {
+      margin-left: auto;
+      color: rgba(255,255,255,0.3);
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg"></div>
+  <div class="container">
+
+    <div class="title-block">
+      <span class="line">Choose your language</span>
+      <span class="line">Хэл сонгоно уу</span>
+      <span class="line">请选择语言</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="lang-buttons">
+
+      <a class="lang-btn" href="viewer.html?lang=eng">
+        <span class="flag">🇬🇧</span>
+        <div class="label">
+          <span class="main">English</span>
+          <span class="sub">English</span>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="lang-btn" href="viewer.html?lang=mgl">
+        <span class="flag">🇲🇳</span>
+        <div class="label">
+          <span class="main">Монгол</span>
+          <span class="sub">Mongolian</span>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="lang-btn" href="viewer.html?lang=cn">
+        <span class="flag">🇨🇳</span>
+        <div class="label">
+          <span class="main">中文</span>
+          <span class="sub">Chinese</span>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
