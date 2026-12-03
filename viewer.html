@@ -243,6 +243,7 @@
         <button class="ls-option" data-lang="mgl">🇲🇳 Монгол</button>
         <button class="ls-option" data-lang="cn">🇨🇳 中文</button>
         <button class="ls-option" data-lang="ru">🇷🇺 Русский</button>
+        <button class="ls-option" data-lang="kr">🇰🇷 한국어</button>
       </div>
     </div>
   </div>
@@ -254,9 +255,9 @@
   <script>
     const params = new URLSearchParams(location.search);
     const lang = params.get('lang') || 'eng';
-    const labels = { eng: 'English', mgl: 'Монгол', cn: '中文', ru: 'Русский' };
-    const backLabels = { eng: 'Back', mgl: 'Буцах', cn: '返回', ru: 'Назад' };
-    const flags = { eng: '🇬🇧', mgl: '🇲🇳', cn: '🇨🇳', ru: '🇷🇺' };
+    const labels = { eng: 'English', mgl: 'Монгол', cn: '中文', ru: 'Русский', kr: '한국어' };
+    const backLabels = { eng: 'Back', mgl: 'Буцах', cn: '返回', ru: 'Назад', kr: '뒤로' };
+    const flags = { eng: '🇬🇧', mgl: '🇲🇳', cn: '🇨🇳', ru: '🇷🇺', kr: '🇰🇷' };
 
     document.getElementById('back-text').textContent = backLabels[lang] || 'Back';
     document.title = labels[lang] || 'Viewer';
@@ -294,7 +295,7 @@
     window.addEventListener('scroll', updateBar, { passive: true });
 
     // Language switcher
-    const names = { eng: 'English', mgl: 'Монгол', cn: '中文', ru: 'Русский' };
+    const names = { eng: 'English', mgl: 'Монгол', cn: '中文', ru: 'Русский', kr: '한국어' };
 
     document.getElementById('ls-flag').textContent = flags[lang];
     document.getElementById('ls-name').textContent = names[lang];
